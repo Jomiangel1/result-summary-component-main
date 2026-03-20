@@ -1,0 +1,190 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(240, 240, 254);
+    font-family: "Hanken Grotesk";
+    min-height: 100vh;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: white;
+    border-radius: 30px;
+}
+
+.result {
+    background: linear-gradient(hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    border-radius: 30px;
+    padding: 50px;
+}
+
+.result h4{
+    color: rgba(218, 217, 217, 0.6);
+    font-weight: 400;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.summary h4{
+    color: rgb(20, 1, 85);
+    font-weight: 600;
+    font-size: 20px;
+}
+
+
+.circle {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: linear-gradient(hsla(256, 72%, 46%, 1), hsla(241, 72%, 46%, 0));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.score{
+    font-size: 60px;
+    color: white;
+    font-weight: 700;
+    margin: 0;
+}
+
+.mod{
+    color: rgb(188, 188, 188);
+    margin: 0;
+}
+
+.acknowledgment{
+    color: white;
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.note{
+    width: 220px;
+    text-align: center;
+    color: rgb(218, 217, 217);
+}
+
+.summary {
+    padding: 50px 20px;
+}
+
+.sum {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.sum p{
+    margin: 0;
+}
+
+.sum-left {
+    display: flex;
+    gap: 10px;
+}
+
+.one {
+    border-radius: 10px;
+    background-color: hsla(0, 100%, 67%, 0.1);
+}
+
+.two {
+    border-radius: 10px;
+    background-color: hsla(39, 100%, 56%, 0.1);
+}
+
+.three {
+    border-radius: 10px;
+    background-color: hsla(166, 100%, 37%, 0.1);
+}
+
+.four {
+    border-radius: 10px;
+    background-color: hsla(234, 85%, 45%, 0.1);
+}
+
+.title-1 {
+    color: hsl(0, 100%, 67%);
+}
+
+.title-2 {
+    color: hsl(39, 100%, 56%);
+}
+
+.title-3 {
+    color:hsl(166, 100%, 37%) ;
+}
+
+.title-4 {
+    color: hsl(234, 85%, 45%);
+}
+
+button{
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    background: hsl(224, 30%, 27%);
+    font-weight: 600;
+}
+
+button:hover {
+    background: linear-gradient(hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+    cursor: pointer;
+}
+
+
+
+@media (max-width : 580px) {
+    body{
+        display: block;
+    }
+
+    .container{
+        grid-template-columns: 1fr;
+        width: 100%;
+        margin: auto;
+    }
+
+    .result {
+        border-top-left-radius:0 ;
+        border-top-right-radius:0 ;
+        padding-top: 30px;
+    }
+
+    .note{
+        width: 280px;
+    }
+
+    .summary {
+        padding: 25px;
+    }
+
+    .sum{
+        padding: 20px;
+    }
+
+    .sum p{
+        font-size: 18px;
+    }
+}
